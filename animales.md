@@ -3,11 +3,11 @@
 ## vertebrados
 
 ### mamiferos
-    - ![imagen leon](https://okdiario.com/img/2026/02/26/mamifero-animal.jpg "leon")
+![imagen leon](https://okdiario.com/img/2026/02/26/mamifero-animal.jpg "leon")
 
 ### reptiles
 
-    - [Zoo barcelona](https://zoobarcelona.cat/es/animales/reptiles "zoo de barcelona")
+[Zoo barcelona](https://zoobarcelona.cat/es/animales/reptiles "zoo de barcelona")
 
 
 - peces
